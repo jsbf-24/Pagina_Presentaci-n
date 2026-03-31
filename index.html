@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portafolio profesional - Desarrollador web y programador">
+    <meta name="keywords" content="portafolio, desarrollador, programación, web">
+    <title>Mi Portafolio Profesional</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Barra de cosas -->
+    <header id="inicio">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <a href="#inicio">Conoce el Futuro</a>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#inicio" class="nav-link">Inicio</a></li>
+                    <li><a href="#sobre-mi" class="nav-link">Sobre Mí</a></li>
+                    <li><a href="#habilidades" class="nav-link">Habilidades</a></li>
+                    <li><a href="#proyectos" class="nav-link">Proyectos</a></li>
+                    <li><a href="#contacto" class="nav-link">Contacto</a></li>
+                </ul>
+            </div>
+        </nav>
+
+        <!-- Mi sección -->
+        <section class="hero">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1>Hola, soy Sebastián</h1>
+                    <p class="hero-subtitle">Futuro Ingeniero en Sistemas</p>
+                    <p class="hero-description">Apasionado por crear programas funcionales</p>
+                    <a href="#proyectos" class="cta-button">Mis proyectos</a>
+                </div>
+                <div class="hero-image">
+                    <img src="./imagenes/cara.jpeg" alt="foto de Sebastián">
+                </div>
+            </div>
+        </section>
+    </header>
+    <main>
+        <!-- Mis cosas -->
+        <section id="sobre-mi" class="about">
+            <div class="container">
+                <h2>Sobre Mí</h2>
+                <div class="about-content">
+                    <ul class="about-list">
+                        <li><strong>Estudiante de Ingeniería en Sistemas</strong> - 4to semestre</li>
+                        <li><strong>Especialidad:</strong> Seguridad Informática</li>
+                        <li><strong>Universidad:</strong> UIDE</li>
+                        <li><strong>Enfoque:</strong> Ciberseguridad </li>
+                        <li><strong>Pasión:</strong> Crear programas funcionales  y seguros</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Habilidades  -->
+        <section id="habilidades" class="skills">
+            <div class="container">
+                <h2>Habilidades</h2>
+                <div class="skills-grid">
+                    <!-- Lenguajes de Programación -->
+                    <article class="skill-card">
+                        <h3>Lenguajes</h3>
+                        <ul>
+                            <li>HTML5 & CSS3</li>
+                            <li>GO</li>
+                            <li>Python</li>
+                            <li>Java</li>
+                        </ul>
+                    </article>
+
+                    <!-- Cosas adicionales  -->
+                    <article class="skill-card">
+                        <h3>Experiencia</h3>
+                        <ul>
+                            <li>Paginas Web</li>
+                            <li>Manejo de BDD</li>
+                            <li>Git & GitHub</li>
+                            <li>Atención al Cliente</li>
+                        </ul>
+                    </article>
+
+                    <!-- BDD y etc -->
+                    <article class="skill-card">
+                        <h3>Bases de Datos</h3>
+                        <ul>
+                            <li>MySQL</li>
+                            <li>Microsoft SQL Server</li>
+                            <li>SQLite</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Grandes exitos -->
+        <section id="proyectos" class="projects">
+            <div class="container">
+                <h2>Proyectos Destacados</h2>
+                <div class="projects-grid">
+                    <!-- Keylogger -->
+                    <article class="project-card">
+                        <div class="project-image">
+                            <img src="./imagenes/keylogger.jfif" alt="KeyLogger">
+                        </div>
+                        <div class="project-content">
+                            <h3>Keylogger local</h3>
+                            <ul class="project-list">
+                                <li>Registra eventos del teclado</li>
+                                <li>Análisis de datos</li>
+                                <li>Desarrollado en Python</li>
+                            </ul>
+                            <a href="https://github.com/jsbf-24/KeyLogger" class="btn-secondary" target="_blank" rel="noopener noreferrer">Ver en GitHub</a>
+                        </div>
+                    </article>
+
+                    <!-- Proyecto 2 -->
+                    <article class="project-card">
+                        <div class="project-image">
+                            <img src="./imagenes/encriptar.jfif" alt="Encriptación">
+                        </div>
+                        <div class="project-content">
+                            <h3>Encriptación de Matrices</h3>
+                            <ul class="project-list">
+                                <li>Algoritmos de encriptación</li>
+                                <li>Operaciones con matrices</li>
+                                <li>Seguridad de datos</li>
+                            </ul>
+                            <a href="https://github.com/jsbf-24/ejercicio-2-Encriptaci-n-de-matrices" class="btn-secondary" target="_blank" rel="noopener noreferrer">Ver en GitHub</a>
+                        </div>
+                    </article>
+
+                    <!-- Mi gran exito-->
+                    <article class="project-card">
+                        <div class="project-image">
+                            <img src="./imagenes/api.png" alt="API y Hackeo">
+                        </div>
+                        <div class="project-content">
+                            <h3>API y Hackeo - Ejercicio</h3>
+                            <ul class="project-list">
+                                <li>Integración con APIs externas</li>
+                                <li>Pruebas de seguridad</li>
+                                <li>Hackeo ético práctico</li>
+                            </ul>
+                            <a href="https://github.com/jsbf-24/Api-y-hackeo-ejercicio" class="btn-secondary" target="_blank" rel="noopener noreferrer">Ver en GitHub</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contactos -->
+        <section id="contacto" class="contact">
+            <div class="container">
+                <h2>Contacto</h2>
+                
+                <div class="contact-methods">
+                    <a href="mailto:juanse.baez2006@gmail.com" class="contact-card">
+                        <div class="contact-icon">✉️</div>
+                        <h3>Email</h3>
+                        <p>juanse.baez2006@gmail.com</p>
+                    </a>
+
+                    <a href="tel:+5930978938201" class="contact-card">
+                        <div class="contact-icon">📱</div>
+                        <h3>Teléfono</h3>
+                        <p>+593 978 938 201</p>
+                    </a>
+
+                    <a href="https://maps.google.com/?q=Ecuador" class="contact-card" target="_blank" rel="noopener noreferrer">
+                        <div class="contact-icon">📍</div>
+                        <h3>Ubicación</h3>
+                        <p>Ecuador</p>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Parte de abajo -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Redes Sociales</h3>
+                <ul class="social-links">
+                    <li><a href="https://github.com/jsbf-24" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+                    <li><a href="https://www.youtube.com/@juanse2.4" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+                    <li><a href="https://www.instagram.com/juansebaez_/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+                    <li><a href="https://www.tiktok.com/@juanse2.4" target="_blank" rel="noopener noreferrer">TikTok</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Mi Portafolio. Diseñado por Sebastián</p>
+        </div>
+    </footer>
+</body>
+</html>
